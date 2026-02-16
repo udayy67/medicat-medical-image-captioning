@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Large dataset
+captions.jsonl
+
+# Python
+__pycache__/
+*.pyc
+
+# Node / React
+node_modules/
+build/
+
+# OS files
+.DS_Store
+
